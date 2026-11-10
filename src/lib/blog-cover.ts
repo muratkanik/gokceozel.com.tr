@@ -17,6 +17,10 @@ const GENERIC_BLOG_COVERS = [
 
 const KEYWORD_COVER_POOLS: Array<{ pattern: RegExp; covers: string[] }> = [
   {
+    pattern: /eksozom|genoskop|longevity|rejeneratif|rna|hücre|hucre|stem.?cell|kök.?hücre/i,
+    covers: [OLD_SITE_SERVICE_IMAGES['cilt-yenileme'], OLD_SITE_SERVICE_IMAGES.mezoterapi, '/images/drgo_21.jpg'],
+  },
+  {
     pattern: /revizyon|revision/i,
     covers: [OLD_SITE_SERVICE_IMAGES['revizyon-rinoplasti'], OLD_SITE_SERVICE_IMAGES.rinoplasti],
   },
