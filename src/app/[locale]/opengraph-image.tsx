@@ -112,7 +112,7 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
           gap: 32,
         }}>
           {([['15+', ({tr:'Yıl',en:'Years',ar:'سنة',ru:'Лет',fr:'Ans',de:'Jahre'} as Record<string,string>)[locale] ?? 'Yıl'], ['100+', ({tr:'Yayın',en:'Pubs.',ar:'نشر',ru:'Публ.',fr:'Publ.',de:'Publ.'} as Record<string,string>)[locale] ?? 'Yayın'], ['H-12', 'Index'], ['4.9★', ({tr:'Puan',en:'Score',ar:'تقييم',ru:'Рейтинг',fr:'Score',de:'Score'} as Record<string,string>)[locale] ?? 'Puan']] as [string,string][]).map(([val, lbl]) => (
-            <div key={lbl} style={{ textAlign: 'center' as const }}>
+            <div key={lbl} style={{ display: 'flex', flexDirection: 'column' as const, alignItems: 'center', textAlign: 'center' as const }}>
               <div style={{ color: '#d4b97a', fontSize: 34, fontWeight: 700 }}>{val}</div>
               <div style={{ color: '#9a8f7c', fontSize: 13 }}>{lbl}</div>
             </div>
