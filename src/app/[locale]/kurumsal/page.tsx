@@ -15,12 +15,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     languages[loc] = seoUrl(loc);
   });
   return {
+    title: 'Prof. Dr. Gökçe Özel Kliniği',
+    description: 'Prof. Dr. Gökçe Özel Kliniği hakkında bilgi.',
     alternates: {
       canonical: seoUrl(locale),
       languages,
     },
   };
 }
+
 
 export default async function KurumsalPage() {
   const supabase = await createClient();
