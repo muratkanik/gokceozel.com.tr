@@ -14,13 +14,29 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   SEO_LOCALES.forEach((loc) => {
     languages[loc] = seoUrl(loc);
   });
+  const supabase = await createClient();
+  const { data: seoPage } = await supabase
+    .from('content_entries')
+    .select('translations')
+    .eq('slug', 'prof-dr-gokce-ozel-klinigi')
+    .single();
+
+  const seoTitle = seoPage?.translations?.tr?.title || 'Prof. Dr. Gökçe Özel Kliniği';
+  const plain = String(seoPage?.translations?.tr?.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const seoDescription = plain
+    ? (plain.length > 155 ? plain.slice(0, 155).replace(/\s+\S*$/, '') + '…' : plain)
+    : seoTitle + ' hakkında bilgi.';
+
   return {
+    title: seoTitle,
+    description: seoDescription,
     alternates: {
       canonical: seoUrl(locale),
       languages,
     },
   };
 }
+
 
 export default async function KurumsalPage() {
   const supabase = await createClient();
