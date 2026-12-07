@@ -109,6 +109,14 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
 
   const canonicalUrl = locale === 'tr' ? `${baseUrl}/blog/${slug}` : `${baseUrl}/${locale}/blog/${slug}`;
 
+  // Blog detay sayfalarinda hic H1 yoktu: baslik yalnizca <title> etiketinde
+  // bulunuyor, sayfa dogrudan H2 ile basliyordu (48 yazinin tamami). Hero
+  // blogu olan yazilarda H1'i BlockRenderer bastigi icin orada tekrarlamiyoruz.
+  const hasHeroBlock = page.blocks.some((b: any) => b.componentType === 'hero_slider');
+  // metaTitle bazi yazilarda "Baslik | Prof. Dr. Gokce Ozel" seklinde; H1'de
+  // marka ekini tasimiyoruz.
+  const articleHeading = (seo?.metaTitle || page.titleInternal).split(' | ')[0].trim();
+
   // Article JSON-LD with full @id entity chain for E-E-A-T and AI citation
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -184,6 +192,9 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
             &larr; {backLabel[locale as keyof typeof backLabel] || backLabel.tr}
           </Link>
         </div>
+        {!hasHeroBlock && (
+          <h1 className="font-serif text-3xl md:text-5xl text-white mb-10 leading-[1.1]">{articleHeading}</h1>
+        )}
         <div className="relative aspect-[16/8] rounded-[1.5rem] overflow-hidden mb-10 border border-white/10 bg-[#111714]">
           <img src={cover} alt={seo?.metaTitle || page.titleInternal} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/65 via-transparent to-transparent" />
