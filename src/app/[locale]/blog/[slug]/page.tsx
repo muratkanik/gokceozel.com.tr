@@ -174,6 +174,11 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
 
   const relatedLabel = { tr: 'İlgili Hizmetler', en: 'Related Services', ar: 'الخدمات ذات الصلة', ru: 'Связанные услуги', fr: 'Services connexes', de: 'Verwandte Leistungen' };
 
+  // hero_slider blocks render their own <h1>; only render the post title as <h1> when none is present,
+  // so every blog post has exactly one H1. Prefer titleInternal: metaTitle may carry a brand suffix.
+  const hasHeroBlock = page.blocks.some(b => b.isActive && b.componentType === 'hero_slider');
+  const postHeading = page.titleInternal || seo?.metaTitle || '';
+
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-white py-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
@@ -188,6 +193,11 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           <img src={cover} alt={seo?.metaTitle || page.titleInternal} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/65 via-transparent to-transparent" />
         </div>
+        {!hasHeroBlock && postHeading && (
+          <h1 className="font-serif text-3xl md:text-5xl text-white mb-10 leading-tight">
+            {postHeading}
+          </h1>
+        )}
         <BlockRenderer blocks={page.blocks} locale={locale} />
 
         {relatedServices.length > 0 && (
