@@ -13,14 +13,22 @@ const SEO_LOCALES = ['tr', 'en', 'ar', 'ru', 'fr', 'de'];
 const seoUrl = (loc: string) => (loc === 'tr' ? `${SEO_BASE_URL}/${hizmetlerSegment(loc)}` : `${SEO_BASE_URL}/${loc}/${hizmetlerSegment(loc)}`);
 
 // Sayfaya özel title/description (yinelenen ana sayfa meta'sını önler).
-// Sadece tr ve en tanımlı; diğer diller layout varsayılanını kullanmaya devam eder.
+// Altı dilin tamamı tanımlı (metinler sayfanın kendi yayındaki başlık ve spot metninden alındı).
 const PAGE_TITLES: Record<string, string> = {
   tr: 'Hizmetler: Rinoplasti, Endolift ve Yüz Estetiği | Prof. Dr. Gökçe Özel',
   en: 'Services: Rhinoplasty, Endolift and Facial Aesthetics | Prof. Dr. Gökçe Özel',
+  ru: "Наши услуги | Prof. Dr. Gökçe Özel",
+  de: "Unsere Leistungen | Prof. Dr. Gökçe Özel",
+  ar: "خدماتنا | Prof. Dr. Gökçe Özel",
+  fr: "Nos services | Prof. Dr. Gökçe Özel",
 };
 const PAGE_DESCRIPTIONS: Record<string, string> = {
   tr: "Rinoplasti, revizyon rinoplasti, blefaroplasti, botoks, dolgu ve mezoterapi dahil Prof. Dr. Gökçe Özel'in Ankara ve Antalya'daki tüm hizmetleri.",
   en: 'Rhinoplasty, revision rhinoplasty, blepharoplasty, Botox, fillers and mesotherapy - all services offered by Prof. Dr. Gökçe Özel in Ankara and Antalya.',
+  ru: "Комплексные эстетические процедуры с учётом естественного баланса лица, функций и индивидуальных ожиданий.",
+  de: "Umfassende ästhetische Behandlungen, die auf die natürliche Balance des Gesichts, dessen Funktion und persönliche Erwartungen abgestimmt sind.",
+  ar: "علاجات تجميلية شاملة مصممة بما يتناسب مع التوازن الطبيعي للوجه والوظيفة والتوقعات الشخصية.",
+  fr: "Soins esthétiques complets planifiés autour de l'équilibre naturel du visage, de sa fonction et des attentes personnelles.",
 };
 
 // Self-referencing canonical + hreflang (layout default points every page at the home page).

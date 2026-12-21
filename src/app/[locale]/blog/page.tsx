@@ -11,14 +11,22 @@ const SEO_LOCALES = ['tr', 'en', 'ar', 'ru', 'fr', 'de'];
 const seoUrl = (loc: string) => (loc === 'tr' ? `${SEO_BASE_URL}/blog` : `${SEO_BASE_URL}/${loc}/blog`);
 
 // Sayfaya özel title/description (yinelenen ana sayfa meta'sını önler).
-// Sadece tr ve en tanımlı; diğer diller layout varsayılanını kullanmaya devam eder.
+// Altı dilin tamamı tanımlı (metinler sayfanın kendi yayındaki başlık ve spot metninden alındı).
 const PAGE_TITLES: Record<string, string> = {
   tr: 'Blog: Rinoplasti ve Yüz Estetiği Yazıları | Prof. Dr. Gökçe Özel',
   en: 'Blog: Rhinoplasty and Facial Aesthetics Articles | Prof. Dr. Gökçe Özel',
+  ru: "Блог и статьи | Prof. Dr. Gökçe Özel",
+  de: "Blog & Artikel | Prof. Dr. Gökçe Özel",
+  ar: "المدونة والمقالات | Prof. Dr. Gökçe Özel",
+  fr: "Blog & Articles | Prof. Dr. Gökçe Özel",
 };
 const PAGE_DESCRIPTIONS: Record<string, string> = {
   tr: "Burun estetiği öncesi hazırlık, rinoplasti sonrası iyileşme ve yüz estetiği uygulamaları hakkında Prof. Dr. Gökçe Özel'in makaleleri.",
   en: 'Articles by Prof. Dr. Gökçe Özel on rhinoplasty preparation, recovery after surgery and facial aesthetic procedures.',
+  ru: "Экспертные мнения о ринопластике и эстетике: статьи и материалы Prof. Dr. Gökçe Özel.",
+  de: "Expertenmeinungen zu Rhinoplastik und Ästhetik: Artikel und Beiträge von Prof. Dr. Gökçe Özel.",
+  ar: "آراء الخبراء في تجميل الأنف والجماليات: مقالات ومواد من Prof. Dr. Gökçe Özel.",
+  fr: "Avis d'experts en rhinoplastie et esthétique : articles et publications du Prof. Dr. Gökçe Özel.",
 };
 
 // Self-referencing canonical + hreflang (layout default points every page at the home page).
