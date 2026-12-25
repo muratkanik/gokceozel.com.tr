@@ -2,7 +2,6 @@
 
 import { use, useEffect, useMemo, useState } from 'react';
 import dynamic from 'next/dynamic';
-import GoogleReviews from '@/components/GoogleReviews';
 
 const ContactMap = dynamic(() => import('./ContactMap'), {
   ssr: false,
@@ -317,24 +316,24 @@ export default function ClientPage({ params, settings }: PageProps & { settings:
               <h3 className="section-kicker mb-4">{t.social}</h3>
               <div className="space-y-3">
                 <a
-                  href="https://www.instagram.com/drgokceozel"
+                  href="https://www.instagram.com/prof.dr.gokce_ozel"
                   target="_blank" rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[#61706b] hover:text-[#17201e] transition-colors text-[14px] group"
                 >
                   <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#833ab4] via-[#fd1d1d] to-[#fcb045] flex items-center justify-center text-white flex-shrink-0">
                     <InstagramIcon className="h-4 w-4" />
                   </span>
-                  <span className="group-hover:text-[#d4b97a]">@drgokceozel</span>
+                  <span className="group-hover:text-[#d4b97a]">@prof.dr.gokce_ozel</span>
                 </a>
                 <a
-                  href="https://www.youtube.com/@drgokceozel"
+                  href="https://www.youtube.com/@profdrgokceozel"
                   target="_blank" rel="noopener noreferrer"
                   className="flex items-center gap-3 text-[#61706b] hover:text-[#17201e] transition-colors text-[14px] group"
                 >
                   <span className="w-8 h-8 rounded-lg bg-[#FF0000] flex items-center justify-center text-white flex-shrink-0">
                     <YoutubeIcon className="h-4 w-4" />
                   </span>
-                  <span className="group-hover:text-[#d4b97a]">@drgokceozel</span>
+                  <span className="group-hover:text-[#d4b97a]">@profdrgokceozel</span>
                 </a>
                 <a
                   href="https://wa.me/905342096935"
@@ -477,22 +476,6 @@ export default function ClientPage({ params, settings }: PageProps & { settings:
                />
             </div>
           </div>
-        </div>
-        
-        {/* Google Reviews Widget Placeholder */}
-        <div className="mt-16 text-center">
-          <h3 className="text-3xl font-serif text-[#17201e] mb-2">{t.reviewsTitle || 'Hasta Yorumları'}</h3>
-          <p className="text-[#61706b] mb-8">{t.reviewsSubtitle || 'Değerli hastalarımızın deneyimleri bizim için çok önemli.'}</p>
-          
-          <div className="bg-white rounded-[1.35rem] p-6 shadow-sm border border-[#e8efe9]">
-            {/* Elfsight Google Reviews | Untitled Google Reviews */}
-            <script src="https://elfsightcdn.com/platform.js" async></script>
-            <div className="elfsight-app-fa62fa46-5a91-433f-8baf-8ec31fdeeff5" data-elfsight-app-lazy></div>
-          </div>
-          
-          {/* Custom Google API Implementation (Ready to use later) 
-          <GoogleReviews locale={locale} />
-          */}
         </div>
       </div>
     </main>

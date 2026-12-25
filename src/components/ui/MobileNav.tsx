@@ -8,7 +8,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   tr: [
     { label: 'Hizmetlerimiz', href: '/hizmetler' },
     { label: 'Hakkımızda', href: '/gokce-ozel-kimdir' },
-    { label: 'Hasta Yorumları', href: '/hasta-yorumlari' },
     { label: 'Videolar', href: '/videolar' },
     { label: 'Öncesi & Sonrası', href: '/once-sonra' },
     { label: 'Blog', href: '/blog' },
@@ -18,7 +17,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   en: [
     { label: 'Services', href: '/en/services' },
     { label: 'About', href: '/en/gokce-ozel-kimdir' },
-    { label: 'Patient Reviews', href: '/en/hasta-yorumlari' },
     { label: 'Videos', href: '/en/videolar' },
     { label: 'Before & After', href: '/en/once-sonra' },
     { label: 'Blog', href: '/en/blog' },
@@ -28,7 +26,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   ar: [
     { label: 'الخدمات', href: '/ar/services' },
     { label: 'من نحن', href: '/ar/gokce-ozel-kimdir' },
-    { label: 'آراء المرضى', href: '/ar/hasta-yorumlari' },
     { label: 'فيديو', href: '/ar/videolar' },
     { label: 'قبل وبعد', href: '/ar/once-sonra' },
     { label: 'المدونة', href: '/ar/blog' },
@@ -38,7 +35,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   ru: [
     { label: 'Услуги', href: '/ru/services' },
     { label: 'О нас', href: '/ru/gokce-ozel-kimdir' },
-    { label: 'Отзывы', href: '/ru/hasta-yorumlari' },
     { label: 'Видео', href: '/ru/videolar' },
     { label: 'До и после', href: '/ru/once-sonra' },
     { label: 'Блог', href: '/ru/blog' },
@@ -48,7 +44,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   fr: [
     { label: 'Services', href: '/fr/soins' },
     { label: 'À propos', href: '/fr/gokce-ozel-kimdir' },
-    { label: 'Avis patients', href: '/fr/hasta-yorumlari' },
     { label: 'Vidéos', href: '/fr/videolar' },
     { label: 'Avant & Après', href: '/fr/once-sonra' },
     { label: 'Blog', href: '/fr/blog' },
@@ -58,7 +53,6 @@ const NAV_LINKS: Record<string, Array<{ label: string; href: string }>> = {
   de: [
     { label: 'Leistungen', href: '/de/leistungen' },
     { label: 'Über uns', href: '/de/gokce-ozel-kimdir' },
-    { label: 'Patientenbewertungen', href: '/de/hasta-yorumlari' },
     { label: 'Videos', href: '/de/videolar' },
     { label: 'Vorher & Nachher', href: '/de/once-sonra' },
     { label: 'Blog', href: '/de/blog' },

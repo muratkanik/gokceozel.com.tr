@@ -512,7 +512,7 @@ function InstagramFeedBlock({ content, id }: { content: any; id: string }) {
   return (
     <div className="w-full max-w-6xl mx-auto text-center py-12">
       {content.title && <h2 className="font-serif text-3xl text-[#f0d48e] mb-4">{content.title}</h2>}
-      <a href="https://instagram.com/drgokceozel" target="_blank" rel="noopener noreferrer" className="text-[#b8893c] hover:text-white transition-colors text-sm mb-8 inline-block">@drgokceozel Instagram'da Takip Edin</a>
+      <a href="https://instagram.com/prof.dr.gokce_ozel" target="_blank" rel="noopener noreferrer" className="text-[#b8893c] hover:text-white transition-colors text-sm mb-8 inline-block">@prof.dr.gokce_ozel Instagram'da Takip Edin</a>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {[1,2,3,4].map(i => (
           <div key={i} className="aspect-square bg-[#141414] border border-[#2a2a2a] rounded-xl flex items-center justify-center text-[#9a8f7c] text-xs">

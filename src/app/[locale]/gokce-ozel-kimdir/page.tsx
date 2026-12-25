@@ -124,8 +124,8 @@ export default async function BiyografiPage({ params }: { params: Promise<{ loca
       'PRP', 'Mezoterapi', 'Kepçe Kulak Ameliyatı', 'KBB Cerrahisi',
     ],
     sameAs: [
-      'https://www.instagram.com/drgokceozel',
-      'https://www.youtube.com/@drgokceozel',
+      'https://www.instagram.com/prof.dr.gokce_ozel',
+      'https://www.youtube.com/@profdrgokceozel',
       'https://www.typcd.com',
       'https://www.linkedin.com/in/gokceozel',
     ],

@@ -18,7 +18,7 @@ const HERO_DEFAULT = {
     subtitle: 'Rinoplastiden Endolift\'e, blefaroplastiden yüz kontürlemesine — 15+ yıllık akademik deneyimle kişiye özel estetik çözümler.',
     cta1: 'Ücretsiz Ön Görüşme',
     cta2: 'Hizmetleri İncele',
-    stat1: 'Yıl deneyim', stat2: 'Bilimsel yayın', stat3: 'Akademik indeks', stat4: 'Hasta puanı ★',
+    stat1: 'Yıl deneyim', stat2: 'Bilimsel yayın', stat3: 'Akademik indeks',
   },
   en: {
     badge: 'Ankara · ENT Specialist',
@@ -27,7 +27,7 @@ const HERO_DEFAULT = {
     subtitle: 'From rhinoplasty to Endolift, from blepharoplasty to facial contouring — personalized aesthetic solutions with 15+ years of academic expertise.',
     cta1: 'Free Consultation',
     cta2: 'Explore Services',
-    stat1: 'Years experience', stat2: 'Academic papers', stat3: 'h-index', stat4: 'Patient rating ★',
+    stat1: 'Years experience', stat2: 'Academic papers', stat3: 'h-index',
   },
   ar: {
     badge: 'أنقرة · اختصاصية الأنف والأذن والحنجرة',
@@ -36,7 +36,7 @@ const HERO_DEFAULT = {
     subtitle: 'حلول تجميلية شخصية من تجميل الأنف إلى Endolift والعيون وتحديد ملامح الوجه بخبرة أكاديمية تتجاوز 15 عاماً.',
     cta1: 'استشارة أولية',
     cta2: 'استكشاف الخدمات',
-    stat1: 'سنة خبرة', stat2: 'منشور علمي', stat3: 'مؤشر H', stat4: 'تقييم المرضى ★',
+    stat1: 'سنة خبرة', stat2: 'منشور علمي', stat3: 'مؤشر H',
   },
   ru: {
     badge: 'Анкара · ЛОР-специалист',
@@ -45,7 +45,7 @@ const HERO_DEFAULT = {
     subtitle: 'Индивидуальные эстетические решения: ринопластика, Endolift, блефаропластика и контурирование лица.',
     cta1: 'Консультация',
     cta2: 'Услуги',
-    stat1: 'лет опыта', stat2: 'публикаций', stat3: 'h-index', stat4: 'оценка пациентов ★',
+    stat1: 'лет опыта', stat2: 'публикаций', stat3: 'h-index',
   },
   fr: {
     badge: 'Ankara · Spécialiste ORL',
@@ -54,7 +54,7 @@ const HERO_DEFAULT = {
     subtitle: "Rhinoplastie, Endolift, blépharoplastie et traitements esthétiques personnalisés avec plus de 15 ans d'expérience académique.",
     cta1: 'Consultation',
     cta2: 'Voir les services',
-    stat1: "ans d'expérience", stat2: 'publications', stat3: 'h-index', stat4: 'avis patients ★',
+    stat1: "ans d'expérience", stat2: 'publications', stat3: 'h-index',
   },
   de: {
     badge: 'Ankara · HNO-Spezialistin',
@@ -63,7 +63,7 @@ const HERO_DEFAULT = {
     subtitle: 'Individuelle ästhetische Lösungen von Rhinoplastik bis Endolift, Blepharoplastik und Gesichtskonturierung.',
     cta1: 'Beratung',
     cta2: 'Leistungen ansehen',
-    stat1: 'Jahre Erfahrung', stat2: 'Publikationen', stat3: 'h-index', stat4: 'Patientenbewertung ★',
+    stat1: 'Jahre Erfahrung', stat2: 'Publikationen', stat3: 'h-index',
   }
 };
 
@@ -600,12 +600,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       { '@type': 'MedicalOrganization', name: 'Türk Yüz Plastik Cerrahi Derneği (TYPCD)' },
       { '@type': 'MedicalOrganization', name: 'European Academy of Facial Plastic Surgery' },
       { '@type': 'MedicalOrganization', name: 'CMAC International Advisory Board' }
-    ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '145'
-    }
+    ]
   };
 
   return (
@@ -625,11 +620,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             <p className="text-[15px] lg:text-[17px] text-[#efe8dc] max-w-[750px] mb-4 leading-relaxed">
               {h.subtitle || h.description || ''}
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5 max-w-[720px]">
+            <div className="grid grid-cols-3 gap-3 mt-5 max-w-[540px]">
               <div className="hero-stat-card rounded-2xl p-3 text-xs text-[#48544f] min-h-[64px]"><strong className="block font-serif text-[#6f263d] text-[28px] leading-none font-semibold tracking-tight">15+</strong><span className="block mt-1.5 leading-tight">{h.stat1 || 'Yıl deneyim'}</span></div>
               <div className="hero-stat-card rounded-2xl p-3 text-xs text-[#48544f] min-h-[64px]"><strong className="block font-serif text-[#6f263d] text-[28px] leading-none font-semibold tracking-tight">100+</strong><span className="block mt-1.5 leading-tight">{h.stat2 || 'Bilimsel yayın'}</span></div>
               <div className="hero-stat-card rounded-2xl p-3 text-xs text-[#48544f] min-h-[64px]"><strong className="block font-serif text-[#6f263d] text-[28px] leading-none font-semibold tracking-tight">H-12</strong><span className="block mt-1.5 leading-tight">{h.stat3 || 'Akademik indeks'}</span></div>
-              <div className="hero-stat-card rounded-2xl p-3 text-xs text-[#48544f] min-h-[64px]"><strong className="block font-serif text-[#6f263d] text-[28px] leading-none font-semibold tracking-tight">4.9</strong><span className="block mt-1.5 leading-tight">{h.stat4 || 'Hasta puanı ★'}</span></div>
             </div>
 
             {/* Certification & Accreditation Strip */}

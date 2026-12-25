@@ -179,16 +179,9 @@ export default async function RootLayout({
       "medicalSpecialty": ["Otolaryngologic", "PlasticSurgery"],
       "hasMap": "https://maps.google.com/?q=Ümitköy+Ankara+Gökçe+Özel",
       "sameAs": [
-        "https://www.instagram.com/drgokceozel",
-        "https://www.youtube.com/@drgokceozel"
+        "https://www.instagram.com/prof.dr.gokce_ozel",
+        "https://www.youtube.com/@profdrgokceozel"
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "87",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
       "founder": {
         "@type": "Physician",
         "@id": "https://gokceozel.com.tr/#physician",
@@ -217,8 +210,8 @@ export default async function RootLayout({
           "Kepçe Kulak Ameliyatı", "Yüz Gençleştirme", "PRP", "Mezoterapi"
         ],
         "sameAs": [
-          "https://www.instagram.com/drgokceozel",
-          "https://www.youtube.com/@drgokceozel",
+          "https://www.instagram.com/prof.dr.gokce_ozel",
+          "https://www.youtube.com/@profdrgokceozel",
           "https://www.linkedin.com/in/gokceozel",
           "https://www.typcd.com"
         ]
@@ -372,7 +365,6 @@ export default async function RootLayout({
               <ul className="hidden lg:flex gap-5 list-none text-[13px] font-semibold text-[#e8efe9]">
                 <li><a href={serviceListPath(locale)} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('services')}</a></li>
                 <li><a href={localePath(locale, '/gokce-ozel-kimdir')} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('about')}</a></li>
-                <li><a href={localePath(locale, '/hasta-yorumlari')} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('reviews')}</a></li>
                 <li><a href={localePath(locale, '/videolar')} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('videos')}</a></li>
                 <li><a href={localePath(locale, '/blog')} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('blog')}</a></li>
                 <li><a href={localePath(locale, '/sss')} className="hover:text-[#b88746] transition-colors py-1.5 relative">{tNav('faq')}</a></li>
@@ -413,8 +405,8 @@ export default async function RootLayout({
                   </div>
                   <p className="text-[#9a8f7c] text-[13px] mb-5">{tFooter('description')}</p>
                   <div className="flex gap-4 text-sm font-medium text-gold-soft">
-                    <a href="https://www.instagram.com/drgokceozel" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
-                    <a href="https://www.youtube.com/@drgokceozel" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">YouTube</a>
+                    <a href="https://www.instagram.com/prof.dr.gokce_ozel" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Instagram</a>
+                    <a href="https://www.youtube.com/@profdrgokceozel" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">YouTube</a>
                   </div>
                 </div>
                 
@@ -434,7 +426,6 @@ export default async function RootLayout({
                   <ul className="space-y-3 text-[13px]">
                     <li><a href={localePath(locale, '/gokce-ozel-kimdir')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('about')}</a></li>
                     <li><a href={localePath(locale, '/blog')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('blog')}</a></li>
-                    <li><a href={localePath(locale, '/hasta-yorumlari')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('reviews')}</a></li>
                     <li><a href={localePath(locale, '/once-sonra')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('beforeAfter')}</a></li>
                     <li><a href={localePath(locale, '/sss')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('faq')}</a></li>
                     <li><a href={localePath(locale, '/iletisim')} className="text-[#b9c3bd] hover:text-gold-soft transition-colors">{tNav('contact')}</a></li>
