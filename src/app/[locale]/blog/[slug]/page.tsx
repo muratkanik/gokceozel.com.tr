@@ -188,6 +188,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           <img src={cover} alt={seo?.metaTitle || page.titleInternal} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/65 via-transparent to-transparent" />
         </div>
+        <h1 className="font-serif text-3xl md:text-5xl leading-tight mb-8 md:mb-10 text-white">{(seo?.metaTitle || page.titleInternal).replace(/\s*\|\s*Prof\. Dr\. Gökçe Özel\s*$/i, '').trim()}</h1>
         <BlockRenderer blocks={page.blocks} locale={locale} />
 
         {relatedServices.length > 0 && (
