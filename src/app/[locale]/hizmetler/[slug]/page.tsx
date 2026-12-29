@@ -67,9 +67,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     fr: 'Ankara | Prof. Dr. Gökçe Özel',
     de: 'Ankara | Prof. Dr. Gökçe Özel',
   };
-  const seoTitle = seo?.metaTitle
-    ? seo.metaTitle
-    : `${serviceTitle} ${locationSuffix[locale] || locationSuffix.tr}`;
+  const brandSuffix = locationSuffix[locale] || locationSuffix.tr;
+  const brandAnchor = brandSuffix.split('|').pop()?.trim() || brandSuffix;
+  // Veritabanindan gelen metaTitle varken marka/sehir eki hic eklenmiyordu ve
+  // hizmet sayfalarinin title'i markasiz kaliyordu. Marka zaten yaziliysa
+  // tekrarlamamak icin kontrol ediyoruz.
+  const storedTitle = seo?.metaTitle?.trim();
+  const baseSeoTitle = storedTitle || serviceTitle;
+  const seoTitle = baseSeoTitle.includes(brandAnchor) ? baseSeoTitle : `${baseSeoTitle} ${brandSuffix}`;
 
   return {
     title: seoTitle,
